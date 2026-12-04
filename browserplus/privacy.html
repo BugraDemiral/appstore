@@ -1,1 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Browser+ — Privacy Policy</title>
+<style>
+    :root { color-scheme: light dark; }
+    body { font: 17px/1.7 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; margin: 0; background: #fafafa; color: #202124; }
+    main { max-width: 760px; margin: auto; padding: 48px 24px 72px; }
+    h1 { font-size: 2.2rem; line-height: 1.2; letter-spacing: -.035em; }
+    h2 { margin-top: 2rem; font-size: 1.25rem; line-height: 1.4; }
+    a { color: #4942bb; overflow-wrap: anywhere; }
+    .date { color: #62656b; }
+    .summary { border-left: 4px solid #6b5ddd; padding: 12px 20px; background: #f0eefb; border-radius: 0 10px 10px 0; }
+    li { margin: .5rem 0; }
+    @media (prefers-color-scheme: dark) { body { background: #15151a; color: #eeeef3; } .date { color: #b0b0bd; } .summary { background: #242137; } a { color: #b6acff; } }
+  </style>
+</head>
+<body>
+<main>
+<h1>Browser+ Privacy Policy</h1>
+<p class="date">Last updated: 4 December 2026</p>
+<p>This policy explains how Browser+ handles information. “We”, “us” and “our” refer to the developer identified on Browser+’s App Store listing.</p>
+<p class="summary">Browser+ routes its in-app web browsing through the Tor network. It does not include advertising or third-party analytics SDKs, and does not send your browsing history or visited URLs to a developer-operated server. Private tabs use temporary WebKit storage. Bookmarks and settings are stored locally.</p>
+
+<h2>1. Browsing through Tor</h2>
+<p>Browser+ uses an embedded Tor client and iOS WebKit to load websites, including onion services. In-app web content is configured to use Tor’s local SOCKS proxy. If a usable Tor connection is unavailable, Browser+ is designed to block browsing rather than switch the page to a direct connection.</p>
+<p>Tor routing involves other network participants. Your internet provider or local network may be able to see that you are connecting to Tor or a bridge. Tor relays process connection information needed to route traffic. Destination websites can see the requests you make and the information you provide. For ordinary websites, Tor exit relays may observe unencrypted HTTP traffic; use HTTPS where available.</p>
+<p>Browser+ may contact the Tor Project’s connection-check service through its Tor-configured web connection to test connectivity. The service handles that request under its own policies. Tor connection setup also requires communication with Tor infrastructure.</p>
+<p>Browser+ is not a device-wide VPN. This routing applies to its in-app web browsing, not all traffic from your device. Apple’s App Store, billing and other system services use their own connections. Links opened in another app or system browser are governed by that app’s behaviour and policies.</p>
+
+<h2>2. Private sessions and website data</h2>
+<p>Each private tab uses a non-persistent WebKit website data store. Cookies, site storage and other session information may exist while the tab is active. Open tabs and their navigation state are used to provide browsing and are not intentionally saved as a persistent browsing-history database.</p>
+<p>Clear Private Data closes tabs and requests cleanup of the app’s web data. New Identity closes tabs, clears their private web data and asks Tor for new circuits. These actions do not delete bookmarks, app settings, copies held by websites, or information you have already sent to another service. New Identity does not guarantee a different exit address or prevent a website from recognising an account or information you disclose.</p>
+<p>Temporary browsing does not guarantee that no trace can exist in operating-system diagnostics, device memory, screenshots or records maintained by external services.</p>
+
+<h2>3. Locally stored information</h2>
+<p>Browser+ stores information needed for features you choose to use, including:</p>
+<ul>
+<li>Bookmarks, including their saved addresses and titles.</li>
+<li>Browser preferences, such as a custom start-page address and background behaviour.</li>
+<li>Tor connection preferences, such as custom bridge details and a preferred exit country, together with operational files needed by the embedded Tor client.</li>
+<li>Your choice to enable the optional Face ID or device lock.</li>
+</ul>
+<p>These settings and bookmarks are not synchronised to a developer account or uploaded to our servers. Some app data may be included in device backups managed by Apple, depending on your settings and the type of file. Revoking or ending a Pro subscription does not itself erase bookmarks or open sessions.</p>
+
+<h2>4. Device authentication</h2>
+<p>If you enable the optional device lock, Browser+ asks iOS to authenticate you using the authentication methods available on your device, such as Face ID, Touch ID or a device passcode. The app receives the authentication outcome; it does not receive your biometric templates or passcode. An enabled lock remains active when a Pro subscription ends and can be turned off in the app after you unlock it.</p>
+
+<h2>5. Purchases and subscriptions</h2>
+<p>Apple processes Browser+ Pro purchases, renewals and restoration through StoreKit. Browser+ uses product information, introductory-offer eligibility and verified transaction and entitlement information to display offers and decide whether Pro access is available. It does not use a developer-operated subscription backend or receive your payment card details through the app.</p>
+<p>Apple handles Apple Account, payment and purchase information under the <a href="https://www.apple.com/legal/privacy/en-ww/">Apple Privacy Policy</a>. The <a href="terms.html">Browser+ Terms of Use</a> describe subscription conditions.</p>
+
+<h2>6. Diagnostics and external services</h2>
+<p>Browser+ creates local operational diagnostics about Tor startup, connection recovery and navigation errors. These may include error codes and connection state; navigation-host information is marked private and hashed in the app’s logging calls. These diagnostics are not a browsing analytics feed and are not sent to a developer telemetry backend. The app does not automatically transmit your visited URLs or browsing history to us.</p>
+<p>Apple may process diagnostics and provide App Store reports under its own services and your settings. Websites you visit, search engines, Tor network participants and external apps handle their own data under their respective policies. Logging into a website or submitting personal information can identify you to that service even when you use Tor.</p>
+<p>We do not sell your browsing data or include third-party advertising or tracking SDKs. This privacy page contains no tracking scripts, cookies or externally loaded fonts.</p>
+
+<h2>7. Your controls and retention</h2>
+<p>You can close private tabs, use Clear Private Data or New Identity, delete bookmarks, change connection and background settings, and manage your subscription through the app or Apple’s subscription settings. Bookmarks and preferences remain locally until changed, deleted or removed with the app; operational files and diagnostics may be retained according to app and system behaviour.</p>
+<p>Deleting the app, rather than offloading it, removes its local app data from that installation. Copies in device backups and records held by Apple or other services are governed by those services and your settings. Deleting Browser+ does not cancel an Apple subscription. We cannot remotely retrieve or erase device-only browsing sessions, bookmarks or settings.</p>
+
+<h2>8. Contact and changes</h2>
+<p>For privacy questions or requests, use the developer’s App Support contact on Browser+’s App Store listing. If you contact us, we receive the information you choose to send and use it to respond. Correspondence is retained only as needed to handle the request and applicable obligations. Avoid including private browsing information unless necessary.</p>
+<p>We may update this policy as Browser+ changes. The date above identifies the latest revision. Material changes will be reflected here and, where appropriate, communicated through the app.</p>
+</main>
+</body>
+</html>
 
