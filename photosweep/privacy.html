@@ -1,1 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="How PhotoSweep handles photo access, on-device analysis, local preferences and purchases.">
+  <title>PhotoSweep — Privacy Policy</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body { font: 17px/1.7 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; margin: 0; background: #fafafa; color: #202124; }
+    main { max-width: 760px; margin: auto; padding: 48px 24px 72px; }
+    h1 { font-size: 2.2rem; line-height: 1.2; letter-spacing: -.035em; }
+    h2 { margin-top: 2rem; font-size: 1.25rem; line-height: 1.4; }
+    a { color: #4942bb; overflow-wrap: anywhere; }
+    .date { color: #62656b; }
+    .summary { border-left: 4px solid #6b5ddd; padding: 12px 20px; background: #f0eefb; border-radius: 0 10px 10px 0; }
+    li { margin: .5rem 0; }
+    @media (prefers-color-scheme: dark) { body { background: #15151a; color: #eeeef3; } .date { color: #b0b0bd; } .summary { background: #242137; } a { color: #b6acff; } }
+  </style>
+</head>
+<body>
+<main>
+  <h1>PhotoSweep Privacy Policy</h1>
+  <p class="date">Last updated: 4 December 2026</p>
+  <p>This policy explains how PhotoSweep handles information when you use the app. In this policy, “we” and “our” refer to the developer of PhotoSweep identified on its App Store listing.</p>
+  <p class="summary">PhotoSweep analyses your accessible photos and screenshots on your device. The app does not upload your photo library or recognised screenshot text to our servers or to a cloud AI service. PhotoSweep does not require an account and does not include advertising or third-party analytics SDKs.</p>
+
+  <h2>1. Photo library access</h2>
+  <p>PhotoSweep requests permission to read and make changes to your photo library so it can find duplicate or similar images, assess image quality, identify potentially outdated screenshots and delete items you choose to remove. It processes image content, recognised text and relevant photo information, such as creation dates and local photo identifiers, for these features.</p>
+  <p>You can grant access to selected photos or to your full library, and change or revoke access in iOS Settings. With limited access, the app can only analyse items that iOS makes available to it, so results may be incomplete.</p>
+  <p>If an image is stored in iCloud Photos rather than available locally, Apple's photo library services may download it to your device so PhotoSweep can display or analyse it. Your iCloud Photos settings and Apple's policies govern that transfer.</p>
+
+  <h2>2. On-device analysis and optional AI models</h2>
+  <p>Image comparison, quality assessment, text recognition and screenshot analysis run locally. Where available, optional downloadable Gemma models provide additional on-device analysis. PhotoSweep does not send the photos, screenshots or recognised text used in these analyses to a remote AI inference service, and does not upload them for developer-operated model training.</p>
+  <p>Model downloads require an internet connection. The download provider receives ordinary connection information, such as your IP address and the requested file, and may handle that information under its own policies. Optional models require acceptance of the <a href="https://ai.google.dev/gemma/terms">Gemma terms</a>. Downloaded models can be removed through the app's model settings. Availability depends on the app version, configured downloads and device capabilities.</p>
+
+  <h2>3. Information stored on your device</h2>
+  <p>PhotoSweep stores settings and information needed for its features locally. Depending on the features you use, this includes:</p>
+  <ul>
+    <li>App preferences and your acceptance of optional model terms.</li>
+    <li>Downloaded AI model files and local processing caches.</li>
+    <li>Local photo identifiers, screenshot categories, purpose and relevance classifications, and observations about whether previously analysed screenshots remain in your accessible library.</li>
+    <li>Your keep/delete decisions and derived preference signals used to adapt future screenshot suggestions.</li>
+  </ul>
+  <p>These preference signals are used within the app, rather than sent to a developer analytics service. Derived screenshot classifications may describe information in your screenshots, so they should be treated as private data even though they remain local. Temporary thumbnails and scan results may also be held in memory while you use the app.</p>
+  <p>Local settings and files may be included in device backups managed by Apple, depending on your backup settings and the type of file. Revoking photo access does not by itself erase settings or preference information already stored by the app.</p>
+
+  <h2>4. Deleting photos and managing local data</h2>
+  <p>PhotoSweep submits deletion requests to Apple's Photos framework for items you choose to delete. iOS controls the applicable permission and confirmation process. Deletions may affect other devices if you use iCloud Photos. Any recovery through Recently Deleted is controlled by Apple Photos; PhotoSweep does not maintain a separate recovery copy of deleted photos.</p>
+  <p>You can remove optional downloaded models in the app and manage photo permissions in iOS Settings. Deleting the app, rather than offloading it, removes its local app data from that installation. Copies in device backups are governed by your backup settings. Removing PhotoSweep does not itself delete the photos in your photo library.</p>
+
+  <h2>5. Purchases</h2>
+  <p>In-app purchases and restoration are handled by Apple through StoreKit. PhotoSweep uses App Store product and verified transaction information to determine whether paid features are available. We do not receive your payment card details through the app. Apple handles your Apple Account, billing and purchase records under the <a href="https://www.apple.com/legal/privacy/en-ww/">Apple Privacy Policy</a>.</p>
+
+  <h2>6. Analytics, advertising and sharing</h2>
+  <p>PhotoSweep does not include third-party advertising or analytics SDKs and does not sell your photo content or local preference data. It does not send your photo library, recognised screenshot text or local keep/delete profile to our servers.</p>
+  <p>Apple may provide App Store reporting or diagnostics under its own services and your settings. Those services are separate from PhotoSweep's local photo analysis. If you open an external link, the destination website handles your visit under its own privacy policy. This privacy page contains no analytics scripts, cookies or externally loaded fonts.</p>
+
+  <h2>7. Contact and information you choose to send</h2>
+  <p>For privacy questions or requests, use the developer's App Support contact provided on PhotoSweep's App Store listing. If you contact us, we receive the information you choose to include, such as your contact details and message. We use it to respond to your request and retain it only as needed to handle that correspondence and any applicable obligations. Please avoid sending private photos or screenshots unless they are necessary for your request.</p>
+  <p>We cannot retrieve or erase your device-only photo analysis or preference information remotely. You control that information through the app, your device and your backup settings.</p>
+
+  <h2>8. Changes to this policy</h2>
+  <p>We may update this policy as PhotoSweep changes. The date above identifies the latest revision. Material changes to how information is handled will be reflected in the updated policy and, where appropriate, communicated through the app.</p>
+</main>
+</body>
+</html>
 
